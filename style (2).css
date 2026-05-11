@@ -1,0 +1,50 @@
+@chatset "UTF-8";
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body{
+    background-image: linear-gradient(to right, #011142, #023BE6);
+}
+
+div{
+    margin: auto;
+    width: 600px;
+    background-color: #0040ffc4;
+    width: 600px;
+    border-radius: 15px;
+   margin: auto;
+   box-shadow: 5px 5px 15px rgba(0, 35, 148, 0.616);
+}
+input{
+    border-radius: 15px;
+    border: none;
+    width: 150px;
+    padding: 8px;
+    text-align: center;
+}
+form{
+    text-align: center;
+    padding: 4px;
+
+    
+}
+button{
+    border: none;
+    border-radius: 12px;
+    width: 150px;
+    height: 40px;
+    text-align: center;
+    font-family: serif;
+    background-color: #0028a18c;
+    color: white;
+    box-shadow: 5px 3px 15px rgba(0, 35, 148, 0.616);
+    
+}
+h1{
+    text-align: center;
+    font-family: serif;
+    color: white;
+}
